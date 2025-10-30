@@ -10,6 +10,8 @@ class Calculator():
     def summation(self):
         return self.firstNum + self.secondNum + self.num
 
+    def test(self):
+        print("test1")
 obj= Calculator(2,3) #object creation
 print(obj.summation())
 

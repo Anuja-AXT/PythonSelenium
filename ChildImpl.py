@@ -10,6 +10,7 @@ class ChildImpl(Calculator):
     def getCompleteData(self):
         return self.num2 + Calculator.num + Calculator.summation(self)
 
-
+    def test2(self):
+        print("test2")
 obj= ChildImpl()
 print(obj.getCompleteData())
