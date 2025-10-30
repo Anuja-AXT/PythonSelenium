@@ -8,3 +8,5 @@ with open('test.txt', 'w') as writer :
 
 print("Hi")
 print("Hello")
+print("statement3")
+print("statement4")

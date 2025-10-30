@@ -15,3 +15,4 @@ while line!="":
     line=file.readline() #control will also go to next line
 
 file.close()
+print("statement5")
